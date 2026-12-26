@@ -1,97 +1,233 @@
 <div align="center">
-  <img src="assets/banner.svg" alt="Divyanshi Singh — full-stack and AI developer" width="100%" />
-</div>
+
+# ⚡ Divyanshi Singh
+
+### Turning messy real-world problems into shipped products.
+
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&duration=2800&pause=900&color=00F7FF&center=true&vCenter=true&width=650&lines=Full-Stack+%26+AI+Developer;FastAPI+%2B+React+%2B+TypeScript+%2B+Python;Building+NextStep+%7C+RoofRay+%7C+Awaaz+%7C+Harbour;Hackathon+Builder+%7C+SIH+2026+%2B+SIC+AI+Hackathon+4;Always+shipping+something+new" alt="Typing SVG" />
 
 <br/>
 
-<div align="center">
+[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/itsdivyaXhiii11)
+[![Gmail](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:thakurdivyanshiii11@gmail.com)
 
-[![Followers](https://img.shields.io/github/followers/itsdivyaXhiii11?label=Followers&style=flat-square&color=58a6ff&labelColor=0d1117&logo=github)](https://github.com/itsdivyaXhiii11?tab=followers)
-[![Public repos](https://img.shields.io/badge/dynamic/json?url=https://api.github.com/users/itsdivyaXhiii11&query=$.public_repos&label=Public%20repos&style=flat-square&color=58a6ff&labelColor=0d1117&logo=github)](https://github.com/itsdivyaXhiii11?tab=repositories)
-![Profile views](https://komarev.com/ghpvc/?username=itsdivyaXhiii11&style=flat-square&color=58a6ff&label=Profile%20views)
+![Profile Views](https://komarev.com/ghpvc/?username=itsdivyaXhiii11&label=Profile%20Views&color=00F7FF&style=flat-square)
 
 </div>
 
-## Hey, I'm Divyanshi 👋
+---
 
-I'm a full-stack developer and AI/ML builder. I like taking messy, real-world problems — college paperwork, rooftop solar, finding yourself in event photos, loan servicing — and shipping clean products that actually work for them.
+### `> whoami`
 
-- 🔭 **Currently building:** **NextStep** — an end-to-end Letter of Recommendation portal for GSSS IETW, from student request to faculty approval to college-template PDFs
-- 🧠 **Deep in:** retrieval-augmented generation, speech disentanglement, computer-vision pipelines and LLM agents with real safety guarantees
-- 🏆 **Hackathons:** Smart India Hackathon 2026 *(BIS Standards Navigator)* · SIC AI Hackathon 4 *(Awaaz)*
-- 🧩 **I care about:** tested code, thoughtful UX, and documentation that actually helps the next person
-- 💬 **Ask me about:** FastAPI, React + TypeScript, Supabase, OCR/vision pipelines — or whatever side quest I'm on right now
+```yaml
+name: Divyanshi Singh
+role: Full-Stack & AI Developer
+stack: FastAPI · React · TypeScript · Python · Supabase · PostgreSQL
+current_focus: RAG pipelines · speech disentanglement · computer vision · LLM agents
+currently_building: NextStep — Letter of Recommendation portal for colleges
+hackathons: Smart India Hackathon 2026 · SIC AI Hackathon 4
+approach: Ship it, test it, document it, then make it faster
+```
 
-## 🛠 Tech I build with
+---
+
+### 🧠 Tech Stack
+
+<table align="center">
+<tr>
+<td valign="top" width="50%">
 
 **Languages**
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
-![SQL](https://img.shields.io/badge/SQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)
+<br/>
+<img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white"/>
+<img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white"/>
+<img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black"/>
+<img src="https://img.shields.io/badge/SQL-4169E1?style=flat-square&logo=postgresql&logoColor=white"/>
 
 **Frontend**
-![React](https://img.shields.io/badge/React-61DAFB?style=for-the-badge&logo=react&logoColor=black)
-![Next.js](https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white)
-![Vite](https://img.shields.io/badge/Vite-646CFF?style=for-the-badge&logo=vite&logoColor=white)
-![Tailwind CSS](https://img.shields.io/badge/Tailwind%20CSS-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=white)
-![TanStack Query](https://img.shields.io/badge/TanStack%20Query-FF4154?style=for-the-badge&logo=reactquery&logoColor=white)
+<br/>
+<img src="https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB"/>
+<img src="https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white"/>
+<img src="https://img.shields.io/badge/Vite-646CFF?style=flat-square&logo=vite&logoColor=white"/>
+<img src="https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white"/>
+<img src="https://img.shields.io/badge/TanStack_Query-FF4154?style=flat-square&logo=reactquery&logoColor=white"/>
 
-**Backend & data**
-![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white)
-![Node.js](https://img.shields.io/badge/Node.js-5FA04E?style=for-the-badge&logo=nodedotjs&logoColor=white)
-![Express](https://img.shields.io/badge/Express-000000?style=for-the-badge&logo=express&logoColor=white)
-![Supabase](https://img.shields.io/badge/Supabase-3FCF8E?style=for-the-badge&logo=supabase&logoColor=white)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)
-![Pydantic](https://img.shields.io/badge/Pydantic-E92063?style=for-the-badge&logo=pydantic&logoColor=white)
+**Tools & Deploy**
+<br/>
+<img src="https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white"/>
+<img src="https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white"/>
+<img src="https://img.shields.io/badge/Vercel-000000?style=flat-square&logo=vercel&logoColor=white"/>
+<img src="https://img.shields.io/badge/Render-46E3B7?style=flat-square&logo=render&logoColor=white"/>
+<img src="https://img.shields.io/badge/Google_Drive-4285F4?style=flat-square&logo=googledrive&logoColor=white"/>
 
-**AI/ML & tooling**
-![Ollama](https://img.shields.io/badge/Ollama-000000?style=for-the-badge&logo=ollama&logoColor=white)
-![OpenCV](https://img.shields.io/badge/OpenCV-5C3EE8?style=for-the-badge&logo=opencv&logoColor=white)
-![InsightFace](https://img.shields.io/badge/InsightFace-4B5563?style=for-the-badge)
-![OpenTelemetry](https://img.shields.io/badge/OpenTelemetry-425CC7?style=for-the-badge&logo=opentelemetry&logoColor=white)
-![Vitest](https://img.shields.io/badge/Vitest-6E9F18?style=for-the-badge&logo=vitest&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
-![Vercel](https://img.shields.io/badge/Vercel-000000?style=for-the-badge&logo=vercel&logoColor=white)
-![Render](https://img.shields.io/badge/Render-46E3B7?style=for-the-badge&logo=render&logoColor=white)
+</td>
+<td valign="top" width="50%">
 
-## 🚀 Featured work
+**Backend & Data**
+<br/>
+<img src="https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white"/>
+<img src="https://img.shields.io/badge/Node.js-5FA04E?style=flat-square&logo=nodedotjs&logoColor=white"/>
+<img src="https://img.shields.io/badge/Express-000000?style=flat-square&logo=express&logoColor=white"/>
+<img src="https://img.shields.io/badge/Supabase-3ECF8E?style=flat-square&logo=supabase&logoColor=white"/>
+<img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white"/>
+<img src="https://img.shields.io/badge/Pydantic-E92063?style=flat-square&logo=pydantic&logoColor=white"/>
 
-| Project | What it does | Built with |
-| --- | --- | --- |
-| **[NextStep](https://github.com/itsdivyaXhiii11/NextStep)** · [live](https://nextstep-gamma-nine.vercel.app) | Letter of Recommendation portal for GSSS IETW — students request with documents, faculty review and edit, approved letters download as PDFs in the official college template, coordinators export department reports | React · Vite · Tailwind · Express · Supabase |
-| **[RoofRay](https://github.com/itsdivyaXhiii11/Roof-Ray)** · [live](https://roof-ray.onrender.com) | AI-powered rooftop solar platform — estimation, panel layout on satellite/roof imagery, savings & payback analysis, real-time monitoring and energy sharing | FastAPI · React · TypeScript |
-| **[Awaaz](https://github.com/itsdivyaXhiii11/Awaaz)** | Speech disentanglement — splits any voice clip into **content, speaker, style and room**, so one factor can change while the others stay fixed. Built for SIC AI Hackathon 4 | Python |
-| **[Harbour](https://github.com/itsdivyaXhiii11/harbour-gate)** | Automated loan-servicing agent — 14 servicing tools, deterministic safety guards, prompt-injection defence, immutable audit log and OpenTelemetry tracing | Python · LLM agents · OTel |
-| **[PicMe](https://github.com/itsdivyaXhiii11/PicMe)** | Face-search photo portal — scan your face and see only the event photos you actually appear in | FastAPI · InsightFace · Google Drive |
-| **[Raseed](https://github.com/itsdivyaXhiii11/Raseed)** | Receipt & bill analyzer — OCR/vision extraction into schema-validated JSON, a deduplicated CSV expense log and automatic total-mismatch flags | Python · Pydantic · Tesseract |
-| **[BIS Standards Navigator](https://github.com/itsdivyaXhiii11/bis-sahayak-v2)** | Grounded RAG over BIS standards with pgvector retrieval and local Ollama models — Smart India Hackathon 2026, PS SIH26107 | Next.js · TypeScript · pgvector · Ollama |
+**AI/ML & Observability**
+<br/>
+<img src="https://img.shields.io/badge/Ollama-000000?style=flat-square&logo=ollama&logoColor=white"/>
+<img src="https://img.shields.io/badge/OpenCV-5C3EE8?style=flat-square&logo=opencv&logoColor=white"/>
+<img src="https://img.shields.io/badge/InsightFace-4B5563?style=flat-square"/>
+<img src="https://img.shields.io/badge/OpenTelemetry-425CC7?style=flat-square&logo=opentelemetry&logoColor=white"/>
+<img src="https://img.shields.io/badge/Vitest-6E9F18?style=flat-square&logo=vitest&logoColor=white"/>
 
-**More projects:** [Safety Smith Hub](https://github.com/itsdivyaXhiii11/safety-smith-hub) — mine-safety management platform *(React · TypeScript · Supabase)* · [Solace](https://github.com/itsdivyaXhiii11/Solace) — a private place for photos, shared memory spaces and scrapbook journals *(TypeScript)* · [RecoSphere / GradTrack](https://github.com/itsdivyaXhiii11/RecoSphere) — higher-studies & LOR management portal *(React · Express · Supabase)*
+</td>
+</tr>
+</table>
 
-## 📊 GitHub at a glance
+---
+
+### 🚀 Featured Builds
+
+<table align="center">
+<tr>
+<td width="50%" valign="top">
+
+**🎓 [NextStep](https://github.com/itsdivyaXhiii11/NextStep)**
+<br/>
+`React` `Vite` `Tailwind CSS` `Express` `Supabase` `PDFKit`
+
+End-to-end Letter of Recommendation portal for colleges — students request LORs with supporting documents, faculty review and edit before approving, approved letters export as PDFs in the official template, and coordinators track progress and export reports. **[Live →](https://nextstep-gamma-nine.vercel.app)**
+
+</td>
+<td width="50%" valign="top">
+
+**☀️ [RoofRay](https://github.com/itsdivyaXhiii11/Roof-Ray)**
+<br/>
+`FastAPI` `React` `TypeScript`
+
+AI-powered rooftop solar platform — instant solar potential, cost and payback estimates, automatic panel layout on roof and satellite imagery, real-time system monitoring and energy sharing between users. **[Live →](https://roof-ray.onrender.com)**
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+**🏦 [Harbour](https://github.com/itsdivyaXhiii11/harbour-gate)**
+<br/>
+`Python` `LLM Agents` `OpenTelemetry`
+
+Automated loan-servicing agent for a regulated lender — 14 servicing tools with deterministic safety guards, an immutable audit log, spend controls, prompt-injection defence and full OpenTelemetry tracing.
+
+</td>
+<td width="50%" valign="top">
+
+**📸 [PicMe](https://github.com/itsdivyaXhiii11/PicMe)**
+<br/>
+`FastAPI` `InsightFace` `Google Drive API`
+
+Face-search photo portal — scan your face and instantly see only the event photos you appear in, with face matching running on InsightFace and photos served straight from Google Drive.
+
+</td>
+</tr>
+</table>
+
+---
+
+### 🏆 Hackathon Builds
+
+<table align="center">
+<tr>
+<td width="50%" valign="top">
+
+**🎙️ [Awaaz](https://github.com/itsdivyaXhiii11/Awaaz)**
+<br/>
+`Python` `Speech Processing`
+
+Speech disentanglement — splits any voice clip into **content, speaker, style and room**, so one factor can be changed while the others stay fixed.
+
+**SIC AI Hackathon 4** · Problem 3
+
+</td>
+<td width="50%" valign="top">
+
+**📘 [BIS Standards Navigator](https://github.com/itsdivyaXhiii11/bis-sahayak-v2)**
+<br/>
+`Next.js` `TypeScript` `PostgreSQL` `pgvector` `Ollama`
+
+Grounded RAG over BIS standards — strict TypeScript, vector retrieval with pgvector, local LLM inference via Ollama and a 618-test suite backing it up.
+
+**Smart India Hackathon 2026** · PS SIH26107
+
+</td>
+</tr>
+</table>
+
+---
+
+### 🧩 More Builds
+
+<table align="center">
+<tr>
+<td width="50%" valign="top">
+
+**🧾 [Raseed](https://github.com/itsdivyaXhiii11/Raseed)**
+<br/>
+`Python` `Pydantic` `Tesseract OCR`
+
+Receipt and bill analyzer — OCR/vision extraction into schema-validated JSON, a deduplicated CSV expense log and automatic flags when line items don't add up to the printed total.
+
+</td>
+<td width="50%" valign="top">
+
+**⛑️ [Safety Smith Hub](https://github.com/itsdivyaXhiii11/safety-smith-hub)**
+<br/>
+`React` `TypeScript` `Supabase` `Tailwind CSS` `TanStack Query`
+
+Mine-safety management platform — workers report hazards, run daily checklists and watch training videos while managers track SOS alerts and analytics.
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+**📖 [Solace — Memory Diary](https://github.com/itsdivyaXhiii11/Solace)**
+<br/>
+`Next.js` `TypeScript` `Tailwind CSS` `Vitest`
+
+A private place for photos, shared memory spaces and scrapbook journals — vintage-interface frontend with gallery, memory and journal flows in progress.
+
+</td>
+<td width="50%" valign="top">
+
+**🎓 [RecoSphere / GradTrack](https://github.com/itsdivyaXhiii11/RecoSphere)**
+<br/>
+`React` `Express` `Supabase` `Resend`
+
+Higher-studies and LOR management portal for college placement departments — role-based workflows, email notifications and document handling, deployed at zero monthly cost.
+
+</td>
+</tr>
+</table>
+
+---
+
+### 📊 GitHub at a Glance
 
 <div align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=itsdivyaXhiii11&show_icons=true&include_all_commits=true&rank_icon=github&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=58a6ff&icon_color=bc8cff&text_color=c9d1d9" height="170" alt="Divyanshi's GitHub stats" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=itsdivyaXhiii11&layout=compact&langs_count=8&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=58a6ff&text_color=c9d1d9" height="170" alt="Top languages" />
+  <img src="https://github-readme-stats.vercel.app/api?username=itsdivyaXhiii11&show_icons=true&include_all_commits=true&rank_icon=github&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=00F7FF&icon_color=00F7FF&text_color=c9d1d9" height="170" alt="Divyanshi's GitHub stats" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=itsdivyaXhiii11&layout=compact&langs_count=8&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=00F7FF&text_color=c9d1d9" height="170" alt="Top languages" />
 </div>
 
 <div align="center">
-  <img src="https://streak-stats.demolab.com?user=itsdivyaXhiii11&theme=tokyonight&hide_border=true&background=0D1117&ring=58A6FF&fire=BC8CFF&currStreakLabel=58A6FF" alt="GitHub streak" />
+  <img src="https://streak-stats.demolab.com?user=itsdivyaXhiii11&theme=tokyonight&hide_border=true&background=0D1117&ring=00F7FF&fire=00F7FF&currStreakLabel=00F7FF&sideLabels=00F7FF&dates=8b949e" alt="GitHub streak" />
 </div>
 
-<div align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=itsdivyaXhiii11&theme=tokyo-night&bg_color=0d1117&color=58a6ff&line=bc8cff&point=ffffff&area=true&hide_border=true" width="100%" alt="Contribution activity graph" />
-</div>
-
-## 🤝 Let's connect
+---
 
 <div align="center">
 
-[![GitHub](https://img.shields.io/badge/GitHub-itsdivyaXhiii11-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/itsdivyaXhiii11)
-[![Email](https://img.shields.io/badge/Email-thakurdivyanshiii11%40gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:thakurdivyanshiii11@gmail.com)
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:38BDF8,100:A855F7&height=110&section=footer"/>
+
+*"Always building something — one commit at a time."*
 
 </div>
-
-<p align="center"><i>Always building something — feel free to explore the repos, open an issue, or reach out to collaborate.</i></p>
