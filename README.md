@@ -2,9 +2,9 @@
 
 # Divyanshi Singh
 
-### Turning messy real-world problems into shipped products.
+**Full-Stack & AI Developer** · FastAPI · React · TypeScript · Python
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&duration=2800&pause=900&color=CBA6F7&center=true&vCenter=true&width=650&lines=Full-Stack+%26+AI+Developer;FastAPI+%2B+React+%2B+TypeScript+%2B+Python;Building+Khata+Saathi+%7C+Zaika+%7C+NextStep+%7C+RoofRay;Voice-first+AI+%C2%B7+RAG+%C2%B7+LLM+Agents;Always+shipping+something+new" alt="Typing SVG" />
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=19&duration=3000&pause=900&color=CBA6F7&center=true&vCenter=true&width=640&lines=Full-Stack+%26+AI+Developer;Voice-first+AI+%C2%B7+RAG+%C2%B7+LLM+Agents;FastAPI+%2B+React+%2B+TypeScript+%2B+Python;Always+shipping+something+new" alt="Typing SVG" />
 
 <br/>
 
@@ -15,21 +15,18 @@
 
 ---
 
-### `> whoami`
+## About
 
-```yaml
-name: Divyanshi Singh
-role: Full-Stack & AI Developer
-stack: FastAPI · React · TypeScript · Python · Supabase · PostgreSQL
-current_focus: voice-first AI interfaces · RAG pipelines · LLM agents · computer vision
-featured_builds: Khata Saathi · Zaika · NextStep · RoofRay · Awaaz
-hackathons: Smart India Hackathon 2026 · SIC AI Hackathon 4
-approach: Ship it, test it, document it, then make it faster
-```
+I'm a full-stack and AI developer who takes messy, real-world problems and turns them into products people actually use. My work sits at the intersection of **voice-first interfaces**, **retrieval-augmented generation**, **LLM agents** and **computer vision**, built with FastAPI, React, TypeScript and Python.
+
+- **Currently building** — Khata Saathi, Zaika, NextStep and RoofRay
+- **Exploring** — voice-first AI interfaces, RAG pipelines, LLM agents and computer vision
+- **Hackathons** — Smart India Hackathon 2026 · SIC AI Hackathon 4
+- **Ask me about** — FastAPI, React, TypeScript, Supabase, PostgreSQL and voice-driven applications
 
 ---
 
-### 🧠 Tech Stack
+## Tech Stack
 
 <table align="center">
 <tr>
@@ -87,67 +84,19 @@ approach: Ship it, test it, document it, then make it faster
 
 ---
 
-### 🚀 Featured Builds
+## Selected Projects
 
-<table align="center">
-<tr>
-<td width="50%" valign="top">
-
-**🗣️ [Khata Saathi](https://github.com/itsdivyaXhiii11/Khatha-Sathi)** · [Live ↗](https://khatha-sathi.vercel.app)
-<br/>
-`React` `Vite` `FastAPI` `IndexedDB` `Web Speech`
-
-Voice-first khata for kirana stores — shopkeepers speak or type in Kannada, Hindi or English and "Chotu" records udhaar, payments, corrections and undo with read-back, a tamper-evident hash-chained ledger, PIN-encrypted offline storage and auto-sync.
-
-
-</td>
-<td width="50%" valign="top">
-
-**🍽️ [Zaika](https://github.com/itsdivyaXhiii11/Zaika)** · [Live ↗](https://zaika-frontend-six.vercel.app)
-<br/>
-`React` `TypeScript` `FastAPI` `SQLite` `Gemini API`
-
-Multilingual, voice-first food ordering for English, Hindi, Kannada and Hinglish — talk to discover, compare, order and track food across 4 cities, with confirm-before-order dialogue, server-validated offers, hybrid voice + touch and a rule-based NLU fallback.
-
-
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-
-**🎓 [NextStep](https://github.com/itsdivyaXhiii11/NextStep)** · [Live ↗](https://nextstep-gamma-nine.vercel.app)
-<br/>
-`React` `Vite` `Tailwind CSS` `Express` `Supabase`
-
-End-to-end Letter of Recommendation portal for colleges — students request LORs with supporting documents, faculty review and edit before approving, approved letters export as PDFs in the official template, and coordinators track progress and export reports.
-
-</td>
-<td width="50%" valign="top">
-
-**☀️ [RoofRay](https://github.com/itsdivyaXhiii11/Roof-Ray)** · [Live ↗](https://roof-ray.onrender.com)
-<br/>
-`FastAPI` `React` `TypeScript`
-
-AI-powered rooftop solar platform — instant solar potential, cost and payback estimates, automatic panel layout on roof and satellite imagery, real-time system monitoring and energy sharing between users.
-
-</td>
-</tr>
-<tr>
-<td colspan="2" valign="top">
-
-**🎙️ [Awaaz](https://github.com/itsdivyaXhiii11/Awaaz)** — *SIC AI Hackathon 4 · Problem 3*
-<br/>
-`Python` `Speech Processing`
-
-Speech disentanglement — splits any voice clip into **content, speaker, style and room**, so one factor can be changed while the others stay fixed.
-
-</td>
-</tr>
-</table>
+| Project | Description | Stack | Links |
+| :--- | :--- | :--- | :--- |
+| **Khata Saathi** | Voice-first khata (ledger) for kirana stores. Speak or type in Kannada, Hindi or English; records udhaar, payments and corrections with read-back, a tamper-evident hash-chained ledger, PIN-encrypted offline storage and automatic sync. | React · Vite · FastAPI · IndexedDB · Web Speech | [Repository](https://github.com/itsdivyaXhiii11/Khatha-Sathi) · [Live](https://khatha-sathi.vercel.app) |
+| **Zaika** | Multilingual, voice-first food ordering assistant. Discover, compare, order and track food across four cities in English, Hindi, Kannada or Hinglish, with confirm-before-order dialogue, server-validated offers and a rule-based NLU fallback. | React · TypeScript · FastAPI · SQLite · Gemini API | [Repository](https://github.com/itsdivyaXhiii11/Zaika) · [Live](https://zaika-frontend-six.vercel.app) |
+| **NextStep** | End-to-end Letter of Recommendation management portal for colleges. Document submission, faculty review and editing, template-based PDF export and coordinator reporting. | React · Vite · Tailwind CSS · Express · Supabase | [Repository](https://github.com/itsdivyaXhiii11/NextStep) · [Live](https://nextstep-gamma-nine.vercel.app) |
+| **RoofRay** | AI-powered rooftop solar platform. Solar potential, cost and payback estimates, automatic panel layout on roof and satellite imagery, real-time monitoring and energy sharing. | FastAPI · React · TypeScript | [Repository](https://github.com/itsdivyaXhiii11/Roof-Ray) · [Live](https://roof-ray.onrender.com) |
+| **Awaaz** | Speech disentanglement — separates any voice clip into content, speaker, style and room so each factor can be modified independently. Built for SIC AI Hackathon 4 · Problem 3. | Python · Speech Processing | [Repository](https://github.com/itsdivyaXhiii11/Awaaz) |
 
 ---
 
-### 📊 GitHub at a Glance
+## GitHub Activity
 
 <div align="center">
 
@@ -158,6 +107,12 @@ Speech disentanglement — splits any voice clip into **content, speaker, style 
 
 <img src="https://streak-stats.demolab.com?user=itsdivyaXhiii11&hide_border=true&background=1E1E2E&ring=CBA6F7&fire=FAB387&currStreakNum=CDD6F4&sideNums=CDD6F4&currStreakLabel=CBA6F7&sideLabels=89B4FA&dates=6C7086&border_radius=14" alt="GitHub streak" />
 
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/itsdivyaXhiii11/itsdivyaXhiii11/output/snake-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/itsdivyaXhiii11/itsdivyaXhiii11/output/snake-light.svg" />
+  <img alt="Contribution snake animation" src="https://raw.githubusercontent.com/itsdivyaXhiii11/itsdivyaXhiii11/output/snake-dark.svg" />
+</picture>
+
 </div>
 
 ---
@@ -165,7 +120,5 @@ Speech disentanglement — splits any voice clip into **content, speaker, style 
 <div align="center">
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:89B4FA,100:CBA6F7&height=110&section=footer"/>
-
-*"Always building something — one commit at a time."*
 
 </div>
