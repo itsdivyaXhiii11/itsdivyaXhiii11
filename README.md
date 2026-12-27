@@ -11,8 +11,6 @@
 [![GitHub](https://img.shields.io/badge/GitHub-313244?style=for-the-badge&logo=github&logoColor=cdd6f4)](https://github.com/itsdivyaXhiii11)
 [![Email](https://img.shields.io/badge/Email-313244?style=for-the-badge&logo=gmail&logoColor=f38ba8)](mailto:thakurdivyanshiii11@gmail.com)
 
-![Profile Views](https://komarev.com/ghpvc/?username=itsdivyaXhiii11&label=Profile%20Views&color=89b4fa&style=flat-square)
-
 </div>
 
 ---
@@ -154,12 +152,15 @@ Speech disentanglement — splits any voice clip into **content, speaker, style 
 ### 📊 GitHub at a Glance
 
 <div align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=itsdivyaXhiii11&show_icons=true&include_all_commits=true&rank_icon=github&hide_border=true&bg_color=1e1e2e&title_color=cba6f7&icon_color=89b4fa&text_color=cdd6f4&border_radius=14" height="170" alt="Divyanshi's GitHub stats" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=itsdivyaXhiii11&layout=compact&langs_count=8&hide_border=true&bg_color=1e1e2e&title_color=cba6f7&text_color=cdd6f4&border_radius=14" height="170" alt="Top languages" />
-</div>
 
-<div align="center">
-  <img src="https://streak-stats.demolab.com?user=itsdivyaXhiii11&hide_border=true&background=1E1E2E&ring=CBA6F7&fire=FAB387&currStreakNum=CDD6F4&sideNums=CDD6F4&currStreakLabel=CBA6F7&sideLabels=89B4FA&dates=6C7086&border_radius=14" alt="GitHub streak" />
+![Followers](https://img.shields.io/github/followers/itsdivyaXhiii11?label=Followers&style=flat-square&color=313244&logo=github&logoColor=cdd6f4)
+![Public Repos](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fapi.github.com%2Fusers%2FitsdivyaXhiii11&query=%24.public_repos&label=Public%20Repos&style=flat-square&color=313244&logo=github&logoColor=cdd6f4)
+![Profile Views](https://komarev.com/ghpvc/?username=itsdivyaXhiii11&label=Profile%20Views&color=89b4fa&style=flat-square)
+
+<br/>
+
+<img src="https://streak-stats.demolab.com?user=itsdivyaXhiii11&hide_border=true&background=1E1E2E&ring=CBA6F7&fire=FAB387&currStreakNum=CDD6F4&sideNums=CDD6F4&currStreakLabel=CBA6F7&sideLabels=89B4FA&dates=6C7086&border_radius=14" alt="GitHub streak" />
+
 </div>
 
 ---
