@@ -153,7 +153,6 @@ Speech disentanglement — splits any voice clip into **content, speaker, style 
 
 <div align="center">
 
-![Followers](https://img.shields.io/github/followers/itsdivyaXhiii11?label=Followers&style=flat-square&color=313244&logo=github&logoColor=cdd6f4)
 ![Public Repos](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fapi.github.com%2Fusers%2FitsdivyaXhiii11&query=%24.public_repos&label=Public%20Repos&style=flat-square&color=313244&logo=github&logoColor=cdd6f4)
 ![Profile Views](https://komarev.com/ghpvc/?username=itsdivyaXhiii11&label=Profile%20Views&color=89b4fa&style=flat-square)
 
