@@ -108,9 +108,9 @@ I'm a full-stack and AI developer who takes messy, real-world problems and turns
 <img src="https://streak-stats.demolab.com?user=itsdivyaXhiii11&hide_border=true&background=1E1E2E&ring=CBA6F7&fire=FAB387&currStreakNum=CDD6F4&sideNums=CDD6F4&currStreakLabel=CBA6F7&sideLabels=89B4FA&dates=6C7086&border_radius=14" alt="GitHub streak" />
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/itsdivyaXhiii11/itsdivyaXhiii11/output/snake-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/itsdivyaXhiii11/itsdivyaXhiii11/output/snake-light.svg" />
-  <img alt="Contribution snake animation" src="https://raw.githubusercontent.com/itsdivyaXhiii11/itsdivyaXhiii11/output/snake-dark.svg" />
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/itsdivyaXhiii11/itsdivyaXhiii11/output/snake-dark.svg?v=3" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/itsdivyaXhiii11/itsdivyaXhiii11/output/snake-light.svg?v=3" />
+  <img alt="Contribution snake animation" src="https://raw.githubusercontent.com/itsdivyaXhiii11/itsdivyaXhiii11/output/snake-dark.svg?v=3" />
 </picture>
 
 </div>
