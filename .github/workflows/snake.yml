@@ -21,7 +21,7 @@ jobs:
           github_user_name: itsdivyaXhiii11
           outputs: |
             dist/snake-dark.svg?palette=github-dark&color_snake=#f5c2e7&color_dots=#1e1e2e,#313244,#585b70,#74c7ec,#89b4fa
-            dist/snake-light.svg?palette=github-light&color_snake=#8839ef&color_dots=#e6e9ef,#ccd0da,#bcc0cc,#89b4fa,#1e66f5
+            dist/snake-light.svg?palette=github-light&color_snake=#7c3aed&color_dots=#dce0e8,#bcc0cc,#9ca0b0,#7287fd,#1e66f5
 
       - name: Push SVGs to the output branch
         uses: crazy-max/ghaction-github-pages@v4
