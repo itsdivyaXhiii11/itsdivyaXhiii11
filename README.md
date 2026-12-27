@@ -99,7 +99,6 @@ approach: Ship it, test it, document it, then make it faster
 
 Voice-first khata for kirana stores — shopkeepers speak or type in Kannada, Hindi or English and "Chotu" records udhaar, payments, corrections and undo with read-back, a tamper-evident hash-chained ledger, PIN-encrypted offline storage and auto-sync.
 
-*Team project with [@Shravyabharadwaj06](https://github.com/Shravyabharadwaj06)*
 
 </td>
 <td width="50%" valign="top">
@@ -110,7 +109,6 @@ Voice-first khata for kirana stores — shopkeepers speak or type in Kannada, Hi
 
 Multilingual, voice-first food ordering for English, Hindi, Kannada and Hinglish — talk to discover, compare, order and track food across 4 cities, with confirm-before-order dialogue, server-validated offers, hybrid voice + touch and a rule-based NLU fallback.
 
-*Team project with [@Shravyabharadwaj06](https://github.com/Shravyabharadwaj06)*
 
 </td>
 </tr>
